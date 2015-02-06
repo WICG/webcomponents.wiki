@@ -13,7 +13,7 @@ Pros:
 
 Cons:
 * complexity: (link to trac.webkit.org patch removing the code?)
-* performance: subclassing DOM trees results in "submerged" trees that aren't rendered but still participate in style/layout
+* performance: subclassing DOM trees can result in "submerged" trees that aren't rendered but still participate in style/layout
 
 ### Cost/benefit of change:
 * Disables the use case for general inheritance-based component composition (examples: http://blog.quickui.org/2013/11/08/filling-slots-in-shadow/)
