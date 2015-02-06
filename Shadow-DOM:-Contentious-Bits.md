@@ -6,7 +6,6 @@ Discussion:
 [Aug 2011](http://w3-org.9356.n7.nabble.com/Component-Model-Shadow-DOM-Subtree-per-element-One-or-Many-td45247.html),
 [Feb 2015](https://readable-email.org/list/public-webapps/topic/shadow-tree-style-isolation-primitive#content-67)
 
-Summary:
 Pros:
 * enables consistent story for adding shadow trees to builtins
 * provides reasoning about subclassing DOM trees
@@ -40,6 +39,7 @@ Open-by-default Pros:
 * compatible with most of today's tooling/testing/introspection techniques in the wild
 
 Open-by-default Cons:
+* developers are likely to ignore the doorstep in cases where they "just need stuff done", and thus negatively affect component's composition qualities (robustness, maintainability, reuse).
 
 Closed-by-default Pros:
 * provides a more explicit barrier to prevent deliberate access (though not actively hostile attempts at gaining entry)
