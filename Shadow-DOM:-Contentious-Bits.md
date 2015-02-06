@@ -52,4 +52,6 @@ Closed-by-default Cons:
 
 ## The imperative distribution API
 
-Current state: *needs solid proposal*
+Current state: **needs working proposal**
+
+Discussion:
