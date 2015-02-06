@@ -68,3 +68,6 @@ Pros:
 
 Cons:
 * ?
+
+Alternative Ideas:
+* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected.
