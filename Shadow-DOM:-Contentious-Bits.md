@@ -55,3 +55,13 @@ Closed-by-default Cons:
 Current state: **needs working proposal**
 
 Discussion:
+[Spec bug](https://www.w3.org/Bugs/Public/show_bug.cgi?id=18429)
+[Feb 2014](https://lists.w3.org/Archives/Public/public-webapps/2014JanMar/thread.html#msg376),
+[Apr 2014](https://gist.github.com/dglazkov/ce96f673b0b2ce7b8c55)
+
+Pros:
+* Enables more flexible ways to select content into insertion points.
+* Imperative API that explains the declarative ```<content>``` element's magic is good for the platform.
+
+Cons:
+* ?
