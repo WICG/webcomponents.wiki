@@ -50,6 +50,9 @@ Closed-by-default Cons:
 * disables a class of introspection tooling (example: [design-mode introspection in a drag/drop designer](https://polymer-designer.appspot.com/)) and checkers (example: [accessibility checker](https://github.com/GoogleChrome/accessibility-developer-tools))
 * breaks event delegation
 
+Alternative Ideas:
+* Don't have the default value. Make developer choose their mode when creating a shadow root.
+
 ## The imperative distribution API
 
 Current state: **needs working proposal**
