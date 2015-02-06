@@ -1,0 +1,55 @@
+## Multiple Shadow Roots per Element
+
+Current state: **removal being discussed**
+
+Discussion:
+[Aug 2011](http://w3-org.9356.n7.nabble.com/Component-Model-Shadow-DOM-Subtree-per-element-One-or-Many-td45247.html),
+[Feb 2015](https://readable-email.org/list/public-webapps/topic/shadow-tree-style-isolation-primitive#content-67)
+
+Summary:
+Pros:
+* enables consistent story for adding shadow trees to builtins
+* provides reasoning about subclassing DOM trees
+
+Cons:
+* complexity: (link to trac.webkit.org patch removing the code?)
+* performance: may result in "submerged" trees that aren't rendered but still participate in style/layout
+
+Cost/benefit of change:
+* Disables the use case for general inheritance-based component composition (examples: http://blog.quickui.org/2013/11/08/filling-slots-in-shadow/)
+* Makes implementing Shadow DOM easier
+
+Alternative ideas:
+* add imperative equivalent, the ability to transfer a shadow tree from one host to another.
+
+## The default value of "closed shadow tree" flag
+
+Current state: **in need of consensus**, currently spec'd as _open-by-default_, with strong opposition to flip to _closed-by-default_.
+
+Discussion:
+[June 2011](https://lists.w3.org/Archives/Public/public-webapps/2011AprJun/thread.html#msg1364),
+[Feb 2012](https://lists.w3.org/Archives/Public/public-webapps/2013JanMar/thread.html#msg535),
+[Oct 2012](https://lists.w3.org/Archives/Public/public-webapps/2012OctDec/thread.html#msg312),
+[Mar 2013](https://lists.w3.org/Archives/Public/public-webapps/2013JanMar/thread.html#msg800),
+[Feb 2014](https://lists.w3.org/Archives/Public/www-style/2014Feb/thread.html#msg221),
+[Feb 2014](https://lists.w3.org/Archives/Public/www-style/2014Feb/thread.html#msg294),
+[Feb 2015](https://readable-email.org/list/public-webapps/topic/shadow-tree-style-isolation-primitive#content-67)
+
+Open-by-default Pros:
+* offers enough of a doorstep to avoid unintentional wandering across composition boundaries.
+* compatible with most of today's tooling/testing/introspection techniques in the wild
+
+Open-by-default Cons:
+
+Closed-by-default Pros:
+* provides a more explicit barrier to prevent deliberate access (though not actively hostile attempts at gaining entry)
+* ensures that the internal structure of the component is never part of the contract between component user and component developer
+
+Closed-by-default Cons:
+* forces component testing to use different code from what is shipping (no way to test the inside of the component instance)
+* disables a class of introspection tooling (example: [design-mode introspection in a drag/drop designer](https://polymer-designer.appspot.com/)) and checkers (example: [accessibility checker](https://github.com/GoogleChrome/accessibility-developer-tools))
+* breaks event delegation
+
+## The imperative distribution API
+
+Current state: *needs solid proposal*
