@@ -70,7 +70,7 @@ Cons:
 * ?
 
 Alternative Ideas:
-* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output)
+* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output).
 
 ## Separate Event Retargeting out of Style Composition
 
