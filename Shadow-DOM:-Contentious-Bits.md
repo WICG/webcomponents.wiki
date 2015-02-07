@@ -71,3 +71,15 @@ Cons:
 
 Alternative Ideas:
 * The component could achieve nearly the same result by explicitly setting classes on children that need to be selected.
+
+## Separate Event Retargeting out of Style Composition
+
+Current state: **being considered**
+
+Discussion:
+
+Pros:
+* Smaller primitive implementation easier
+
+Cons:
+* Event retargeting is still necessary for closed shadow trees.
