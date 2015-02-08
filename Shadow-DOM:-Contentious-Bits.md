@@ -1,4 +1,4 @@
-## Multiple Shadow Roots per Element
+## A. Multiple Shadow Roots per Element
 
 Current state: **removal being discussed**
 
@@ -21,7 +21,7 @@ Cost/benefit of change:
 Alternative ideas:
 * add imperative equivalent, the ability to transfer a shadow tree from one host to another.
 
-## The default value of "closed shadow tree" flag
+## B. The default value of "closed shadow tree" flag
 
 Current state: **in need of consensus**, currently spec'd as _open-by-default_, with strong opposition to flip to _closed-by-default_.
 
@@ -53,7 +53,7 @@ Closed-by-default Cons:
 Alternative Ideas:
 * Don't have the default value. Make developer choose their mode when creating a shadow root.
 
-## The imperative distribution API
+## C. The imperative distribution API
 
 Current state: **needs working proposal**
 
@@ -72,14 +72,24 @@ Cons:
 Alternative Ideas:
 * The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output).
 
-## Separate Event Retargeting out of Style Composition
+## D. Separate Event Retargeting from of Style Composition
 
 Current state: **being considered**
 
 Discussion:
 
 Pros:
-* Smaller primitive implementation easier
+* Smaller primitives make implementation easier
 
 Cons:
 * Event retargeting is still necessary for closed shadow trees.
+
+## E. Shadow boundary-piercing combinators
+
+Current state: **being considered for removal**
+
+Discussion:
+
+Pros:
+
+Cons:
