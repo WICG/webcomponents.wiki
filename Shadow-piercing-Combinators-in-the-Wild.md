@@ -35,16 +35,17 @@ These scenarios seemed less reasonable:
 
 ####Alternative designs/solutions considered
 
-Several alternative designs were considered in the past:
+A few alternative designs were considered in the past:
 
 * **CSS Variables**. Originally, Shadow DOM was envisioned to rely on CSS Variables (now known as [CSS Custom Properties](http://dev.w3.org/csswg/css-variables/)). This briefly worked in Chromium in 2012, when both were [implemented behind flag](https://www.youtube.com/watch?v=2txPYQOWBtg&t=1963). The developer feedback was that the *CSS Variables* were too fine-grained (per-property) to provide styling APIs for components, and the potential of [property name collisions](https://www.w3.org/Bugs/Public/show_bug.cgi?id=17143).
 * `:part()`. Introduced at W3C [F2F in 2013](https://lists.w3.org/Archives/Public/public-webapps/2013AprJun/0985.html), the `part()` provided a way to define an explicit styling interface for a component widget. This was implemented in Chromium behind a runtime flag for 6 months. The reaction was that it was a step in the right direction, but not enough [1](https://lists.w3.org/Archives/Public/public-webapps/2013JulSep/0012.html) [2](https://lists.w3.org/Archives/Public/public-webapps/2013JulSep/0454.html)
 
-After thorough exploration of the problem space with with various primitives, it might be good to give [CSS Custom Properties](http://dev.w3.org/csswg/css-variables/) a second look. The concern of being too fine-grained seems to be addressed by [CSS Mixins](http://www.xanthir.com/blog/b4Av0), and the 
+After thorough exploration of the problem space with with various primitives, it might be good to give [CSS Custom Properties](http://dev.w3.org/csswg/css-variables/) a second look. The concern of being too fine-grained seems to be addressed by [CSS Mixins](http://www.xanthir.com/blog/b4Av0), and property name conflict resolution per-scope doesn't seem too far-fetched.
 
 ####Performance discussion
 
-One of the less-discussed benefits of style scoping is potential performance gains. Since style scopes act as style resolution boundaries, and the 
+One of the less-discussed benefits of style scoping is potential performance gains. Thanks to style scoping boundary, a typical component in the wild uses shorter selectors (mostly just type or class) and fewer rules per scope ([1](https://github.com/Polymer/paper-button/blob/master/paper-button.html), [2](https://github.com/esprehn/chromium-codereview/blob/master/ui/components/cr-action.html), [3](https://github.com/esprehn/chromium-codereview/blob/master/ui/components/cr-issue-message.css), [4](https://github.com/divshot/ele-web/blob/master/public/components/ele-viewer.html)). Additionally, style scopes act as style resolution boundary, which enables breaking up the process of selector matching into smaller, independent chunks of work -- something that could potentially lead to better style resolution performance. In this regard, the shadow-piercing combinators are contributing negatively: their presence forces the need for selector matching across scopes. It is unclear whether the performance gains will be significant at the moment.
+
 [1]: https://github.com/twbs/bootstrap/compare/master...liudongmiao:shadowdom
 [2]: https://github.com/KarstenB/csstransform/blob/master/bootstrap_deep.css
 [3]: http://japhr.blogspot.com/2014/10/bootstrap-css-with-polymer.html
