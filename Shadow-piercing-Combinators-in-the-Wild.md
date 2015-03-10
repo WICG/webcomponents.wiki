@@ -6,8 +6,8 @@ Blink had been shipping the `/deep/` combinator since [M35](http://blog.chromium
 
 The `/deep/` combinator provided a somewhat incremental workaround for existing CSS theming frameworks and empowered widget consumers to tweak pre-developed widgets styles to their liking. For example:
 
-* retrofitting Bootstrap to work with Shadow DOM is fairly mechanical [1], [2], [3]
-* it's relatively easy to spelunk into a widget to tweak its style [4], [5], [6]
+* retrofitting Bootstrap to work with Shadow DOM is fairly mechanical ([1], [2], [3])
+* it's relatively easy to spelunk into a widget to tweak its style ([4], [5], [6])
 
 ####Negatives
 
