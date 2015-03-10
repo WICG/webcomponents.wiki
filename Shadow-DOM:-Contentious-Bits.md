@@ -92,4 +92,4 @@ Discussion: [Sep 2013](https://lists.w3.org/Archives/Public/public-webapps/2013J
 [Feb 2014](https://lists.w3.org/Archives/Public/www-style/2014Feb/thread.html#msg32),
 [Jan 2015](https://lists.w3.org/Archives/Public/www-style/2014Jan/0603.html)
 
-[Details](Shadow-piercing-Combinators-in-the-Wild)
+[Shadow-piercing Combinators in the Wild](Shadow-piercing-Combinators-in-the-Wild)
