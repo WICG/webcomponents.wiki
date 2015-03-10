@@ -29,4 +29,17 @@ Overall, these seem like the scenarios where the need for `/deep`/ is reasonable
 
 These scenarios seemed less reasonable:
 
+####References
+
+[1]: https://github.com/twbs/bootstrap/compare/master...liudongmiao:shadowdom
+[2]: https://github.com/KarstenB/csstransform/blob/master/bootstrap_deep.css
+[3]: http://japhr.blogspot.com/2014/10/bootstrap-css-with-polymer.html
+[4]: http://stackoverflow.com/questions/28133496/how-to-select-polymer-paper-button-button-content/28136093#28136093
+[5]: http://stackoverflow.com/questions/27368982/polymer-style-paper-input-focused-floating-label-when-paper-input-is-inside-ano/27375055#27375055
+[6]: http://stackoverflow.com/questions/28073392/how-to-override-default-polymer-css/28078248#28078248
+[7]: https://www.polymer-project.org/docs/polymer/layout-attrs.html
+[8]: https://github.com/Polymer/polymer/blob/master/layout.html
+[9]: https://polymerthemes.com/
+[10]: https://pascalprecht.github.io/2014/08/01/sharing-styles-across-web-components-with-polymer-and-core-style/
+
 
