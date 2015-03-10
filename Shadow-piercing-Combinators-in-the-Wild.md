@@ -19,7 +19,7 @@ Definitely seen the predicted abuse of the combinator. A couple of examples:
 
 Interestingly, the first-party theming is actually moving away from using `/deep/` and into more [producer/consumer model][10].
 
-#####Not-unreasonable use cases
+####Not-unreasonable use cases
 
 Overall, these seem like the scenarios where the need for `/deep`/ is reasonable:
 
@@ -27,12 +27,22 @@ Overall, these seem like the scenarios where the need for `/deep`/ is reasonable
 * **UA stylesheet equivalent**. I would like to define a few "global" rules (for example, `table { border-collapse: collapse; }`).
 * **Final tweak**. I have a widget I like, but I need to tweak the style just so to meet my unique requirements.
 
-#####Seemingly-broken use cases
+####Seemingly-broken use cases
 
 These scenarios seemed less reasonable:
 * **Third-party theming**. I would like to provide a service of theming a UI widget library beyond developer's intent.
 * **Abuse of UA stylesheet equivalent**. It is unnerving to see a the **UA stylesheet equivalent** grow too large. A few rules seems okay, but the benefit of the scoping boundaries diminishes rapidly as the number of rules grows.
 
+####Alternative designs/solutions considered
+
+Several alternative designs were considered in the past:
+
+* **CSS Variables**. Originally, Shadow DOM was envisioned to rely on CSS Variables (now known as [CSS Custom Properties](http://dev.w3.org/csswg/css-variables/)). This briefly worked in Chromium in 2012, when both were [implemented behind flag](https://www.youtube.com/watch?v=2txPYQOWBtg&t=1963).
+* `:part()`. Introduced at W3C [F2F in 2013](https://lists.w3.org/Archives/Public/public-webapps/2013AprJun/0985.html), the `part()` provided a way to define an explicit styling interface for a component widget. This was implemented in Chromium behind a runtime flag for 6 months. The reaction was that it was a step in the right direction, but not enough [1](https://lists.w3.org/Archives/Public/public-webapps/2013JulSep/0012.html) [2](https://lists.w3.org/Archives/Public/public-webapps/2013JulSep/0454.html)
+
+####Performance discussion
+
+One of the less-discussed benefits of style scoping is potential performance gains. Since style scopes act as style resolution boundaries, and the 
 [1]: https://github.com/twbs/bootstrap/compare/master...liudongmiao:shadowdom
 [2]: https://github.com/KarstenB/csstransform/blob/master/bootstrap_deep.css
 [3]: http://japhr.blogspot.com/2014/10/bootstrap-css-with-polymer.html
