@@ -29,8 +29,6 @@ Overall, these seem like the scenarios where the need for `/deep`/ is reasonable
 
 These scenarios seemed less reasonable:
 
-####References
-
 [1]: https://github.com/twbs/bootstrap/compare/master...liudongmiao:shadowdom
 [2]: https://github.com/KarstenB/csstransform/blob/master/bootstrap_deep.css
 [3]: http://japhr.blogspot.com/2014/10/bootstrap-css-with-polymer.html
