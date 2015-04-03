@@ -70,7 +70,7 @@ Cons:
 * There are several [proposals](https://gist.github.com/dglazkov/ce96f673b0b2ce7b8c55#distribution-callback), each with its own weaknesses, with no clear winner.
 
 Alternative Ideas:
-* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output). The problem with this proposal is that it does not satisfy the [web components gold standard](https://github.com/webcomponents/gold-standard/wiki#content)'s [content reprojection](https://github.com/webcomponents/gold-standard/wiki/Content-Reprojection) requirement.
+* There are several possible [workarounds](http://jsbin.com/baholi/3/edit?html,js,output), but they do not satisfy the [web components gold standard](https://github.com/webcomponents/gold-standard/wiki#content)'s [content reprojection](https://github.com/webcomponents/gold-standard/wiki/Content-Reprojection) criteria.
 
 ## D. Separate Event Retargeting from of Style Composition
 
