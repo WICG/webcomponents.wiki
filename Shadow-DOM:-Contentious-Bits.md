@@ -93,10 +93,14 @@ Discussion: [Sep 2013](https://lists.w3.org/Archives/Public/public-webapps/2013J
 [Jan 2015](https://lists.w3.org/Archives/Public/www-style/2014Jan/0603.html)
 
 Pros:
-* 
+* Provides somewhat mechanical workaround for existing CSS theming frameworks
+* Empowers widget consumers to tweak pre-developed widgets
+* Provides UA stylesheet equivalent.
 
 Cons:
-* 
+* Third-party theming anti-pattern
+* Developers are tempted to put everything into their "UA stylesheet equivalent"
+* Contributes negatively to potential performance opportunities.
 
 Research:
 * [Shadow-piercing Combinators in the Wild](Shadow-piercing-Combinators-in-the-Wild)
