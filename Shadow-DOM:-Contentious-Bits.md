@@ -70,7 +70,7 @@ Cons:
 * ?
 
 Alternative Ideas:
-* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output). The problem with this proposal is that it does not satisfy the [web components gold standard](https://github.com/webcomponents/gold-standard/wiki#content)
+* The component could achieve nearly the same result by explicitly setting classes on children that need to be selected. [Prototype](http://jsbin.com/baholi/3/edit?html,js,output). The problem with this proposal is that it does not satisfy the [web components gold standard](https://github.com/webcomponents/gold-standard/wiki#content)'s [content reprojection](https://github.com/webcomponents/gold-standard/wiki/Content-Reprojection) requirement.
 
 ## D. Separate Event Retargeting from of Style Composition
 
