@@ -2,6 +2,8 @@
 
 Current state: **removal being discussed**
 
+Spec Bug: [Consider removal of multiple shadow roots](https://www.w3.org/Bugs/Public/show_bug.cgi?id=28446)
+
 Discussion:
 [Aug 2011](http://w3-org.9356.n7.nabble.com/Component-Model-Shadow-DOM-Subtree-per-element-One-or-Many-td45247.html),
 [Feb 2015](https://readable-email.org/list/public-webapps/topic/shadow-tree-style-isolation-primitive#content-67)
@@ -24,6 +26,8 @@ Alternative ideas:
 ## B. The default value of "closed shadow tree" flag
 
 Current state: **in need of consensus**, currently spec'd as _open-by-default_, with strong opposition to flip to _closed-by-default_.
+
+Spec bug: [The default value of open/closed flag](https://www.w3.org/Bugs/Public/show_bug.cgi?id=28445)
 
 Discussion:
 [June 2011](https://lists.w3.org/Archives/Public/public-webapps/2011AprJun/thread.html#msg1364),
@@ -57,6 +61,8 @@ Alternative Ideas:
 
 Current state: **needs working proposal**
 
+Spec bug: [Specify imperative API for node distribution](https://www.w3.org/Bugs/Public/show_bug.cgi?id=18429)
+
 Discussion:
 [Spec bug](https://www.w3.org/Bugs/Public/show_bug.cgi?id=18429),
 [Feb 2014](https://lists.w3.org/Archives/Public/public-webapps/2014JanMar/thread.html#msg376),
@@ -75,6 +81,8 @@ Alternative Ideas:
 ## D. Separate Event Retargeting from of Style Composition
 
 Current state: **being considered**
+
+Spec bug: [Make event retargeting optional](https://www.w3.org/Bugs/Public/show_bug.cgi?id=28444)
 
 Discussion:
 
