@@ -1,7 +1,5 @@
 ## Simple Component
 
-**internal DOM tree**
-
 * implementation details are not accessible using standard DOM traversal/query APIs: [`Node`](https://dom.spec.whatwg.org/#node), [`ParentNode`](https://dom.spec.whatwg.org/#parentnode), [`Element`](https://dom.spec.whatwg.org/#element), etc.)
 * when traversing implementation details, you can't easily walk out.
 * [Event target](https://dom.spec.whatwg.org/#dom-event-target) values do not leak implementation details.
