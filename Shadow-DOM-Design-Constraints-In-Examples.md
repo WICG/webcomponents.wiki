@@ -106,7 +106,7 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 ### Constraints:
 * implementation details of the base class are hidden from the super class.
-* super class should have a choice to render the base class in one of its insertion points.
+* super class should have a choice to compose the rendering of the base class in one of its insertion points.
 
 ## Component Use In Real World
 
