@@ -107,7 +107,7 @@ Constraints:
 Examples:
 
 Constraints:
-* A way to occasionally pierce style-scoping boundaries
+* A way to occasionally cross style-scoping boundaries
 * A way to introspect shadow trees
 
 
