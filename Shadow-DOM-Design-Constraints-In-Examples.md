@@ -1,3 +1,5 @@
+See [Design Refresher](Shadow-DOM-Design-Refresher) for discussion on objectives.
+
 ## Simple Component
 
 ### Calendar
