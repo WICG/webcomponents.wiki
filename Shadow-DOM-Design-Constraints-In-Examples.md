@@ -100,10 +100,12 @@ Constraints:
 ### Basic Sequence
 
 [![basic-sequence](https://w3c.github.io/webcomponents/assets/images/example-basic-sequence.png)](http://component.kitchen/components/basic-web-components/basic-sequence)
-
+A base class for slideshows, image carousels, and other cases where a sequence of items are shown.
+Could be used directly, but is primarily designed as an abstract component. For example, `basic-sequence` could be a base class of `basic-carousel`.
 
 ### Constraints:
-* 
+* implementation details of the base class are hidden from the super class.
+* super class should have a choice to render the base class in one of its insertion points.
 
 ## Component Use In Real World
 
