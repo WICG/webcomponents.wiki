@@ -49,7 +49,9 @@ Constraints:
 
 ## Component With One Insertion Point
 
-Example: 
+### Basic Carousel
+[![basic-carousel](https://w3c.github.io/webcomponents/assets/images/example-basic-carousel.png)](http://component.kitchen/components/basic-web-components/basic-carousel)
+
 
 Constraints:
 
