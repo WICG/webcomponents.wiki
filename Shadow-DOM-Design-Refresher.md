@@ -2,7 +2,7 @@ This is a quick summary of the design decisions made during developing of the Sh
 
 ## Objective
 
-Shadow DOM is a core primitive of [Web Components]((Why-Web-Components%3F)), responsible for hiding implementation details of a component in the same way the HTML elements hide theirs.
+Shadow DOM is a core primitive of [Web Components](Why-Web-Components%3F), responsible for hiding implementation details of a component in the same way the HTML elements hide theirs.
 
 ### Concept
 
