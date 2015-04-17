@@ -80,6 +80,7 @@ carousel.removeChild(anotherImage); // does not break carousel
 * Enable rendering the children of an element at an arbitrary place in the DOM sub-tree that represents the internal implementation details.
 * Element's children are are always its direct children according to standard DOM traversal/query APIs: [`Node`](https://dom.spec.whatwg.org/#node), [`ParentNode`](https://dom.spec.whatwg.org/#parentnode), [`Element`](https://dom.spec.whatwg.org/#element), etc.)
 * Similarly, no additional children from implementation details are detectable by these DOM APIs.
+* Mutating the list of children does not require any knowledge of the implementation details.
 
 ## Component With Several Insertion Points
 
