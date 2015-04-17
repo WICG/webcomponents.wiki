@@ -89,7 +89,7 @@ Constraints:
 
 ## Nested Components
 
-Example: [my-editing-bar + my-zebra](https://gist.github.com/dglazkov/e8402f9ab18ad7ef2e7d)
+Example: [`my-editing-bar` + `my-zebra`](https://gist.github.com/dglazkov/e8402f9ab18ad7ef2e7d)
 
 Constraints:
 * The outside of implementation details is not always main document. Sometimes it's the implementation details of another component.
