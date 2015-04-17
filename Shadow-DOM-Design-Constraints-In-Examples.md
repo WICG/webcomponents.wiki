@@ -1,8 +1,28 @@
 ## Simple Component
 
-## Calendar
+### Calendar
 
 ![basic-calendar](https://w3c.github.io/webcomponents/assets/images/example-calendar.png)
+
+In HTML:
+```html
+<basic-calendar-month></basic-calendar-month>
+```
+
+In JS:
+```js
+var calendar = document.createElement("basic-calendar-month");
+place.appendChild(calendar);
+console.log(calendar.firstChild); // null
+// suppose that #monthTable is an element inside of calendar
+console.log(document.querySelector('#monthTable'); // null
+document.body.addEventListener('click', function(evt) {
+  console.log(evt.target.id); // should never return monthTable
+});
+document.body.addEventListener('mouseenter', function(evt) {
+  console.log(evt.relatedTarget.id); // should never return monthTable
+});
+```
 
 
 Constraints:
