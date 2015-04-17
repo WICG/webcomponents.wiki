@@ -1,5 +1,9 @@
 This is a quick summary of the design decisions made during developing of the Shadow DOM specification and implementation experience.
 
+## Objective
+
+Shadow DOM is a core primitive of [Web Components]((Why-Web-Components%3F)), responsible for hiding implementation details of a component in the same way the HTML elements hide theirs.
+
 ### Concept
 
 * **internal DOM tree** -- a way to use DOM an CSS inside of the element ([example](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#simple-component))
