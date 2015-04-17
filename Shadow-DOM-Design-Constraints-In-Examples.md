@@ -18,7 +18,7 @@ place.appendChild(calendar);
 console.log(calendar.firstChild); // null
 
 // suppose that #monthTable is an element inside of calendar
-console.log(document.querySelector('#monthTable'); // null
+console.log(document.querySelector('#monthTable')); // null
 
 document.body.addEventListener('click', function(evt) {
   console.log(evt.target.id); // should never return monthTable
@@ -27,6 +27,7 @@ document.body.addEventListener('click', function(evt) {
 document.body.addEventListener('mouseenter', function(evt) {
   console.log(evt.relatedTarget.id); // should never return monthTable
 });
+
 ```
 
 Constraints:
