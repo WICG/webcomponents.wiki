@@ -44,7 +44,13 @@ Constraints:
 * The outside of implementation details is not always main document. Sometimes it's the implementation details of another component.
 * Another component's insertion point may end up being a child of the component.
 
-## 
+## Component Use In Real World
+
+Examples:
+
+Constraints:
+* A way to occasionally pierce style-scoping boundaries
+* A way to introspect shadow trees
 
 
 
