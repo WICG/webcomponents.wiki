@@ -8,7 +8,7 @@ Desired results:
 
 *Problem*: it is impossible to make all frameworks, future and past, arrive at and agree on a common contract. 
 
-*Proposed Solution*: Since every framework (aside from canvas/rendering ones) outputs DOM, in order to be reusable, your components **should be indistinguishable from HTML/DOM elements**.
+*Proposed Solution*: Since every framework (aside from canvas/rendering ones) relies on DOM, in order to be reusable, your components **should be indistinguishable from HTML/DOM elements**.
 
 ### Core Primitives
 
