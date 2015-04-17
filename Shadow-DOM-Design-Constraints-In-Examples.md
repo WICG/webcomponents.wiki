@@ -42,13 +42,6 @@ document.body.addEventListener('mouseenter', function(evt) {
  * Style selectors in the document do not match inside of the implementation details
  * Style selectors in the implementation details do not match in the document.
 
-## Inherited Components
-
-Example:
-
-### Constraints:
-* 
-
 ## Component With One Insertion Point
 
 ### Basic Carousel
@@ -101,6 +94,16 @@ Example: [my-editing-bar + my-zebra](https://gist.github.com/dglazkov/e8402f9ab1
 Constraints:
 * The outside of implementation details is not always main document. Sometimes it's the implementation details of another component.
 * Another component's insertion point may end up being a child of the component.
+
+## Inherited Components
+
+### Basic Sequence
+
+[![basic-sequence](https://w3c.github.io/webcomponents/assets/images/example-basic-sequence.png)](http://component.kitchen/components/basic-web-components/basic-sequence)
+
+
+### Constraints:
+* 
 
 ## Component Use In Real World
 
