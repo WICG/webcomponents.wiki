@@ -2,7 +2,7 @@
 
 ## Calendar
 
-![basic-calendar](//w3c.github.io/webcomponents/assets/images/example-calendar.png)
+![basic-calendar](https://w3c.github.io/webcomponents/assets/images/example-calendar.png)
 
 
 Constraints:
