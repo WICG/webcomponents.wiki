@@ -34,7 +34,7 @@ Constraints:
 * Need a way to select which children go into which insertion point.
 * Let internal implementation details style children, distributed into the insertion point.
 * Let internal implementation known which child is distributed into which insertion point.
-* Distribution needs to happen before child style is computed
+* Distribution needs to happen [before](https://gist.github.com/dglazkov/ce96f673b0b2ce7b8c55#distribution-callback) child style is computed
 
 ## Nested Components
 
