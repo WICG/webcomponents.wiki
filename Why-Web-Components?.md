@@ -1,4 +1,4 @@
-The objective of Web Components is to help alleviate the **Composition Problem**, which is a part of the larger [Multiple-Actor Problem](https://gist.github.com/dglazkov/fee1dcb9690baf73dff0).
+The objective of Web Components is to alleviate the **Composition Problem**, which is a part of the larger [Multiple-Actor Problem](https://gist.github.com/dglazkov/fee1dcb9690baf73dff0).
 
 Desired results:
 * fewer breakages when changing out middleware or UI parts of the web app, or when adding third-party components
