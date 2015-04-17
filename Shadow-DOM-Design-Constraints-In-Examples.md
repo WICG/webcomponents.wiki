@@ -12,18 +12,22 @@ In HTML:
 In JS:
 ```js
 var calendar = document.createElement("basic-calendar-month");
+
 place.appendChild(calendar);
+
 console.log(calendar.firstChild); // null
+
 // suppose that #monthTable is an element inside of calendar
 console.log(document.querySelector('#monthTable'); // null
+
 document.body.addEventListener('click', function(evt) {
   console.log(evt.target.id); // should never return monthTable
 });
+
 document.body.addEventListener('mouseenter', function(evt) {
   console.log(evt.relatedTarget.id); // should never return monthTable
 });
 ```
-
 
 Constraints:
 * Implementation details are not accessible using standard DOM traversal/query APIs: [`Node`](https://dom.spec.whatwg.org/#node), [`ParentNode`](https://dom.spec.whatwg.org/#parentnode), [`Element`](https://dom.spec.whatwg.org/#element), etc.)
