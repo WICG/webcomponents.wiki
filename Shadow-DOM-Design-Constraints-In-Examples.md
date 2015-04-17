@@ -2,7 +2,7 @@
 
 ### Calendar
 
-![basic-calendar](https://w3c.github.io/webcomponents/assets/images/example-calendar.png)
+[![basic-calendar](https://w3c.github.io/webcomponents/assets/images/example-calendar.png)](http://component.kitchen/components/basic-web-components/basic-calendar-month)
 
 In HTML:
 ```html
