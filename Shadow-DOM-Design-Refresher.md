@@ -1,4 +1,4 @@
-This is a quick summary of the design decisions made while specifying and implementing Shadow DOM, as well as insight gained from implementation experience.
+This is a quick summary of the design decisions made while specifying and implementing [Shadow DOM](w3c.github.io/webcomponents/spec/shadow/), as well as insight gained from implementation experience.
 
 ## Objective
 
