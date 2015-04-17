@@ -53,7 +53,7 @@ Example:
 [![basic-carousel](https://w3c.github.io/webcomponents/assets/images/example-basic-carousel.png)](http://component.kitchen/components/basic-web-components/basic-carousel)
 
 In HTML:
-```
+```html
 <basic-carousel>
  <img id="image1" src="../basic-sequence/images/image1.jpg">
  <img src="../basic-sequence/images/image2.jpg">
