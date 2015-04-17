@@ -30,7 +30,7 @@ document.body.addEventListener('mouseenter', function(evt) {
 
 ```
 
-Constraints:
+### Constraints:
 * Implementation details are not accessible using standard DOM traversal/query APIs: [`Node`](https://dom.spec.whatwg.org/#node), [`ParentNode`](https://dom.spec.whatwg.org/#parentnode), [`Element`](https://dom.spec.whatwg.org/#element), etc.)
 * When traversing implementation details, you can't easily walk out.
 * [Event target](https://dom.spec.whatwg.org/#dom-event-target) values do not leak implementation details.
@@ -44,7 +44,7 @@ Constraints:
 
 Example:
 
-Constraints:
+### Constraints:
 * 
 
 ## Component With One Insertion Point
@@ -52,8 +52,8 @@ Constraints:
 ### Basic Carousel
 [![basic-carousel](https://w3c.github.io/webcomponents/assets/images/example-basic-carousel.png)](http://component.kitchen/components/basic-web-components/basic-carousel)
 
-
-Constraints:
+### Constraints:
+* 
 
 ## Component With Several Insertion Points
 
