@@ -1,4 +1,4 @@
-This is a quick summary of the design decisions made during developing of the Shadow DOM specification and implementation experience.
+This is a quick summary of the design decisions made while specifying and implementing Shadow DOM, as well as insight gained from implementation experience.
 
 ## Objective
 
