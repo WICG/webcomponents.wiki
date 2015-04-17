@@ -2,13 +2,13 @@ This is a quick summary of the design decisions made during developing of the Sh
 
 ### Concept
 
-* **internal DOM tree** -- a way to use DOM an CSS inside of the element (example)
-* **insertion points** -- some way to position element's children inside of the internal DOM tree (example 1, 2)
+* **internal DOM tree** -- a way to use DOM an CSS inside of the element ([example](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#simple-component))
+* **insertion points** -- some way to position element's children inside of the internal DOM tree ([example](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#component-with-one-insertion-point))
 
 ### Transitive properties 
 Things that fell out of exercising the concept.
 
-* **multiple shadow trees per host** -- to provide override/reuse internal trees when using inheritance (example 1, 2)
+* **multiple shadow trees per host** -- to provide override/reuse internal trees when using inheritance ([example](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#inherited-components))
 * **distributions** -- because another element's insertion point may end up being your child ([example](https://gist.github.com/dglazkov/e8402f9ab18ad7ef2e7d))
 * **event retargeting** -- because events reveal your guts (example)
  * we must go deeper, `relatedEvent` retargeting (example)
