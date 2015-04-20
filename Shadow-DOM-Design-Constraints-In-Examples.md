@@ -96,9 +96,11 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ## Nested Components
 
-Example: [`my-editing-bar` + `my-zebra`](https://gist.github.com/dglazkov/e8402f9ab18ad7ef2e7d)
+### Editing Bar
 
-Constraints:
+[![my-editing-bar](http://dglazkov.github.io/images/my-editing-bar.png)](https://gist.github.com/dglazkov/e8402f9ab18ad7ef2e7d)
+
+### Constraints:
 * The outside of implementation details is not always main document. Sometimes it's the implementation details of another component.
 * Another component's insertion point may end up being a child of the component.
 
