@@ -127,7 +127,7 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 When writing [tests](https://github.com/PolymerElements/marked-element/blob/master/test/marked-element.html#L102) for components, developers frequently need to inspect the contents of the implementation details, the state of the style computation, as well distributions.
 
-For example, when developing `basic-calendar-month` (or rather its nested component), the developer needs to assert that the implementation details are doing the [right thing](https://github.com/basic-web-components/basic-month-name/blob/master/test/basic.tests.js#L28).
+For example, when developing [`basic-calendar-month`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#calendar) (or rather its nested component), the developer needs to assert that the implementation details are doing the [right thing](https://github.com/basic-web-components/basic-month-name/blob/master/test/basic.tests.js#L28).
 
 ### Constraints:
 * A way to occasionally cross style-scoping boundaries
