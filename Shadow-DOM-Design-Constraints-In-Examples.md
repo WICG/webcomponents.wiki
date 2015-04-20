@@ -69,6 +69,9 @@ console.log(carousel.childElementCount);; // returns 5
 carousel.appendChild(anotherImage); // does not break carousel
 
 carousel.removeChild(anotherImage); // does not break carousel
+
+console.log(document.activeElement); // never returns the elements, representing the next/previous buttons in the carousel.
+
 ```
 
 ### Constraints:
