@@ -25,4 +25,4 @@ Things that fell out of exercising the concept.
 Things that were added as a response to real-life scenarios.
 * **`::content` pseudo-element** -- because components commonly want to style elements, distributed insertion points (example)
 * **shadow-piercing combinators** -- because of legacy code, global styling needs, and tweaking ([examples](https://github.com/w3c/webcomponents/wiki/Shadow-piercing-Combinators-in-the-Wild#not-unreasonable-use-cases))
-* **open and open-by-default shadow root** -- because testing/introspection/tweaking tools need access
+* **open and open-by-default shadow root** -- because testing/introspection/tweaking tools need access ([accessibility checker](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#accessibility-checker))
