@@ -82,9 +82,11 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ## Component With Several Insertion Points
 
-### Polymer `core-drawer-panel`
+### Drawer Panel
 
-[Video Tutorial](https://github.com/PolymerElements/marked-element/blob/master/test/marked-element.html#L102)
+[// needs pic](https://www.polymer-project.org/0.5/docs/elements/core-drawer-panel.html)
+
+[Video Tutorial](https://www.youtube.com/watch?v=GAjpaM4HcCQ)
 
 ### Constraints:
 * Need a way to select which children go into which insertion point.
@@ -119,6 +121,9 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 [Accessibility Developer Tools](https://github.com/GoogleChrome/accessibility-developer-tools) is a tool that allows developers to include Accessibility Audits into their developer workflow. The tool traverses the DOM tree of an app (using [PhantomJS](http://phantomjs.org/)) and provides a report. To make analysis of the document complete, it actually needs to [traverse the composed tree](https://github.com/GoogleChrome/accessibility-developer-tools/blob/7339ac43b963264ef74b69458aefebb4ea222697/src/js/AuditRule.js#L138).
 
+### Testing
+
+When writing [tests](https://github.com/PolymerElements/marked-element/blob/master/test/marked-element.html#L102) for components, developers frequently need to inspect the contents of the implementation details, the state of the style computation, as well distributions.
 
 ### Constraints:
 * A way to occasionally cross style-scoping boundaries
