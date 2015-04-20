@@ -17,7 +17,7 @@ Things that fell out of exercising the concept.
 * **event retargeting** -- because events reveal your guts ([`basic-calendar-month`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#calendar))
  * we must go deeper, `relatedEvent` retargeting ([`basic-calendar-month`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#calendar))
  * deeper still, intersection of distributions and event retargeting (example)
-* **`activeElement` retargeting** -- because focus can point to your guts (example)
+* **`activeElement` retargeting** -- because focus can point to your guts (([`basic-calendar-month`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#calendar))
 * **style scoping** -- because want to style things only in internal DOM tree ([`basic-calendar-month`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#calendar))
 
 
