@@ -127,6 +127,8 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 When writing [tests](https://github.com/PolymerElements/marked-element/blob/master/test/marked-element.html#L102) for components, developers frequently need to inspect the contents of the implementation details, the state of the style computation, as well distributions.
 
+For example, when developing `basic-calendar-month` (or rather its nested component), the developer needs to assert that the implementation details are doing the [right thing](https://github.com/basic-web-components/basic-month-name/blob/master/test/basic.tests.js#L28).
+
 ### Constraints:
 * A way to occasionally cross style-scoping boundaries
 * A way to introspect shadow trees
