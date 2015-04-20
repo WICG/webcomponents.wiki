@@ -113,9 +113,12 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 ## Component Use In Real World
 
-Examples:
+### Accessibility Checker
 
-Constraints:
+[Accessibility Developer Tools](https://github.com/GoogleChrome/accessibility-developer-tools) is a tool that allows developers to include Accessibility Audits into their developer workflow. The tool traverses the DOM tree of an app (using [PhantomJS](http://phantomjs.org/)) and provides a report. To make analysis of the document complete, it actually needs to [traverse the composed tree](https://github.com/GoogleChrome/accessibility-developer-tools/blob/7339ac43b963264ef74b69458aefebb4ea222697/src/js/AuditRule.js#L138).
+
+
+### Constraints:
 * A way to occasionally cross style-scoping boundaries
 * A way to introspect shadow trees
 
