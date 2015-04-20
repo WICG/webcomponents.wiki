@@ -82,9 +82,11 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ## Component With Several Insertion Points
 
-Example: (tab strip)
+### Polymer `core-drawer-panel`
 
-Constraints:
+[Video Tutorial](https://github.com/PolymerElements/marked-element/blob/master/test/marked-element.html#L102)
+
+### Constraints:
 * Need a way to select which children go into which insertion point.
 * Let internal implementation details style children, distributed into the insertion point.
 * Let internal implementation known which child is distributed into which insertion point.
