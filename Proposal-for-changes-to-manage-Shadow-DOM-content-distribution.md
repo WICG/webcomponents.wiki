@@ -38,7 +38,7 @@ The following comments are based on analysis of three public web component libra
 
   Alternatively, a number of core- and paper- elements use a select clause with a plain, named attribute, again with the intention of trying to designate a name for an insertion point. E.g., [core-drawer-panel](https://github.com/Polymer/core-drawer-panel/blob/master/core-drawer-panel.html) uses `<content select="[drawer]">` pulls a single light DOM child element with a plain `drawer` attribute into the drawer panel. Here we see a competing convention trying to achieve the same result as using a CSS class name — both are trying to specify to stick an element into an insertion point by name.
 
-  Using CSS selectors to manage content distribution may support use cases that do not appear to come up often in practice. Meanwhile, the very flexibility of offering CSS selectors is producing competing conventions that are trying to fulfill an underlying need that is not being met directly.
+  Using CSS selectors to manage content distribution may support use cases that do not appear to come up often in practice. Meanwhile, the very flexibility of offering CSS selectors is producing competing conventions that are trying to fulfill an underlying need which is not being met directly.
 
 4. A component cannot define a specific insertion points with `select` clauses that distributes nodes after a general `<content>` insertion point with no `select` clause. E.g., a page template component wants to define page header and footer elements that appear respectively above and below a general main region:
 
@@ -50,9 +50,9 @@ The following comments are based on analysis of three public web component libra
   </template>
   ```
 
-  Unfortunately, a page template cannot be constructed this way: the general `<content>` element with no `select` attribute will pick up all content not previously distributed — including the footer. (Discussion on a Shadow DOM [bug](https://www.google.com/url?q=https%3A%2F%2Fwww.w3.org%2FBugs%2FPublic%2Fshow_bug.cgi%3Fid%3D22268&sa=D&sntz=1&usg=AFQjCNEPVbdZAhdYVRQcQrO3kvotzks0OA) has proposed a means of addressing this problem.)
+  Unfortunately, a page template cannot be constructed this way: the general `<content>` element with no `select` attribute will pick up all content not previously distributed — including the footer.
 
-  This issue has come up multiple times in practice, and places non-trivial constraints on the UI which can be constructed with web components. While DOM content can be moved out of document order using, e.g., CSS Regions, that spec is not yet widely supported, and in any event is a cumbersome solution to a common need.
+  This issue has come up multiple times in practice, and places non-trivial constraints on the UI which can be constructed with web components. While DOM content can be moved out of document order using, e.g., CSS Regions, that spec is not yet widely supported, and in any event is a cumbersome solution to a common need. (Discussion on a Shadow DOM [bug](https://www.google.com/url?q=https%3A%2F%2Fwww.w3.org%2FBugs%2FPublic%2Fshow_bug.cgi%3Fid%3D22268&sa=D&sntz=1&usg=AFQjCNEPVbdZAhdYVRQcQrO3kvotzks0OA) has proposed some ways of addressing this problem, but there has been no action on that.)
 
 5. Component subclasses cannot fill in insertion points defined by their base classes. This hinders the creation of well-factored component class libraries. This issue is examined in an example below. As a practical effect of this limitation, none of the three of the component class libraries discussed here make significant use of subclassing. In nearly all interesting cases, the libraries are forced to extend a base class’ behavior by composing an instance of it, rather than inheriting from the base class.
 
