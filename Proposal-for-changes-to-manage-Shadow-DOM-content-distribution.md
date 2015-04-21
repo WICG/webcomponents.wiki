@@ -63,3 +63,36 @@ The following comments are based on analysis of three public web component libra
   To provide some concrete data regarding this feature, an earlier general-purpose component library called [QuickUI](http://www.google.com/url?q=http%3A%2F%2Fquickui.org%2Fcatalog%2F&sa=D&sntz=1&usg=AFQjCNELVo-WYvHN0NWtatvYNtzry8ZGyg) was analyzed. This library, the predecessor to the Basic Web Components library, had ample support for subclassing. QuickUI’s class library contained 94 components, of which 36 are subclasses of another class. Of those 36, 12 components were subclasses that populated insertion points defined by a base class. So approximately ⅓ of the components used subclasses, and ⅓ of those filled in base class insertion points. QuickUI’s base class library contained only general-purpose components, and it is typically proprietary specializations of general components that most need the ability to fill in base class insertion points. Applications building on top of general-purpose components will likely see a higher portion of their app-specific components use subclassing.
 
 It would be ideal if some of these issues could be addressed while preserving the core value of Shadow DOM.
+
+# Combo Box: an example where component subclassing is desired
+
+The above point raises the issue that the current Shadow DOM spec does not support web component subclasses that can partially or completely fill in base class insertion points. Component class hierarchies are useful in a variety of situations. To take just one, consider a simple combobox component:
+
+*** image goes here ***
+
+This combo box example has multiple insertion points:
+
+1. An icon or label that goes in the push button (here, an orange calendar icon)
+2. The contents of the combo box’s dropdown (here, a calendar)
+3. The input element used for the text input portion (here, a date picker).
+
+This type of combo box is extremely common in Mac and Windows client UIs, but relatively rare in web UIs — precisely because of the complexity entailed in getting the details right.
+
+One would like to be able to define a general purpose `<combo-box>` component that handles the opening/closing and positioning of the dropdown. One would then like to be able to define subclasses that extend this <combo-box> to create specialized combo boxes like a `<date-combo-box>`, `<color-combo-box>`, and so on. Unfortunately, the Shadow DOM spec does not directly support common situations such as this.
+
+For a brief period of time, it was possible in Blink for a subclass to distribute nodes to insertion points defined by a base class by placing elements (including `<content>`) inside a `<shadow>` element:
+
+```
+<template>
+  <shadow>
+    <p>
+      Here’s some stock text that will be added to the content
+      below. All these nodes will be picked up by the base class’
+      content insertion point(s).
+    </p>
+    <content></content>
+  </shadow>
+</template>
+```
+
+However, this feature was rolled back due to implementation challenges.
