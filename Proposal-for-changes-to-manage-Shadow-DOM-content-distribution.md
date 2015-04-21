@@ -68,7 +68,7 @@ It would be ideal if these issues could be addressed while preserving the core v
 
 The above point raises the issue that the current Shadow DOM spec does not support web component subclasses that can partially or completely fill in base class insertion points. Component class hierarchies are useful in a variety of situations. To take just one, consider a simple combobox component:
 
-*** image goes here ***
+![date combo box](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/date-combo-box.png)
 
 This combo box example has multiple insertion points:
 
