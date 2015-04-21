@@ -221,5 +221,6 @@ The changes proposed here will better align Shadow DOM with common, real-world s
 
 These changes can be accomplished without the need to support multiple shadow roots on a single element. Dropping that requirement would permit simplification of the Shadow DOM design, making it easier for browser vendors to support and maintain a Shadow DOM implementation.
 
+***
 
 Contributors: Jan Miksovsky, Ryosuke Niwa, Edward O'Connor
