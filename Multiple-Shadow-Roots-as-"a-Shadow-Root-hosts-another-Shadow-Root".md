@@ -18,12 +18,12 @@ Have you wondered a reason why a [tree of trees] [tree of trees] defines that ol
 
 Shadow DOM spec has a concept of [Multiple Shadow Roots]: One element can host *more than* one shadow roots.
 
-However, I can explain [Multiple Shadow Roots] without this *Multiple-ness*. Welcome to this mirrored world.
+However, I can explain [Multiple Shadow Roots] without this *Multiple-ness*. Welcome to this *mirrored* world.
 In this different world, there is no [Multiple Shadow Roots] concept.
-An Element can host only one Shadow Root.
-Instead of that, the difference comes here: "A Shadow Root can host another Shadow Root."
+An element can host only one Shadow Root. The mirrored world lacks this ability.
+However, to be fair, the mirrored world have the following feature: "A Shadow Root can host another Shadow Root."
 
-Both worlds have an equivalent power. Let me explain the equivalence by examples.
+As a result, both worlds have an equivalent power. Let me explain the equivalence by examples.
 
 [Multiple Shadow Roots]: http://w3c.github.io/webcomponents/spec/shadow/#dfn-shadow-roots-list
 
