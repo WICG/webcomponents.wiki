@@ -28,7 +28,7 @@ The following comments are based on analysis of three public web component libra
   </template>
   ```
 
-  One rare exception is core-menu, which does add some components in a wrapper around a `<shadow>`. However, even in that case, the components in question are instances of `<core-a11y-keys>`, a component which defines keyboard shortcuts. That is, the component is not using this wrapper ability to add visible user interface elements, so the general point stands.
+  One rare exception is [core-menu](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2FPolymer%2Fcore-menu%2Fblob%2Fmaster%2Fcore-menu.html&sa=D&sntz=1&usg=AFQjCNH0Rv14ENbplb6VYWFh8CsfVo9m_A), which does add some components in a wrapper around a `<shadow>`. However, even in that case, the components in question are instances of `<core-a11y-keys>`, a component which defines keyboard shortcuts. That is, the component is not using this wrapper ability to add visible user interface elements, so the general point stands.
 
   As with the above point, the fact that no practical component has need for this ability to wrap an older shadow tree suggests the design is solving a problem that does not, in fact, exist in practice.
 
@@ -50,7 +50,7 @@ The following comments are based on analysis of three public web component libra
   </template>
   ```
 
-  Unfortunately, a page template cannot be constructed this way: the general `<content>` element with no `select` attribute will pick up all content not previously distributed — including the footer. (Discussion on a Shadow DOM bug has proposed a means of addressing this problem.)
+  Unfortunately, a page template cannot be constructed this way: the general `<content>` element with no `select` attribute will pick up all content not previously distributed — including the footer. (Discussion on a Shadow DOM [bug](https://www.google.com/url?q=https%3A%2F%2Fwww.w3.org%2FBugs%2FPublic%2Fshow_bug.cgi%3Fid%3D22268&sa=D&sntz=1&usg=AFQjCNEPVbdZAhdYVRQcQrO3kvotzks0OA) has proposed a means of addressing this problem.)
 
   This issue has come up multiple times in practice, and places non-trivial constraints on the UI which can be constructed with web components. While DOM content can be moved out of document order using, e.g., CSS Regions, that spec is not yet widely supported, and in any event is a cumbersome solution to a common need.
 
@@ -60,6 +60,6 @@ The following comments are based on analysis of three public web component libra
 
   Because Shadow DOM does not support this feature, the three existing web component libraries discussed cannot be used as a reference point. Since the desired level of subclassing isn’t supported, it’s not possible to count how many times these libraries would have taken advantage of it.
 
-  To provide some concrete data regarding this feature, an earlier general-purpose component library called QuickUI was analyzed. This library, the predecessor to the Basic Web Components library, had ample support for subclassing. QuickUI’s class library contained 94 components, of which 36 are subclasses of another class. Of those 36, 12 components were subclasses that populated insertion points defined by a base class. So approximately ⅓ of the components used subclasses, and ⅓ of those filled in base class insertion points. QuickUI’s base class library contained only general-purpose components, and it is typically proprietary specializations of general components that most need the ability to fill in base class insertion points. Applications building on top of general-purpose components will likely see a higher portion of their app-specific components use subclassing.
+  To provide some concrete data regarding this feature, an earlier general-purpose component library called [QuickUI](http://www.google.com/url?q=http%3A%2F%2Fquickui.org%2Fcatalog%2F&sa=D&sntz=1&usg=AFQjCNELVo-WYvHN0NWtatvYNtzry8ZGyg) was analyzed. This library, the predecessor to the Basic Web Components library, had ample support for subclassing. QuickUI’s class library contained 94 components, of which 36 are subclasses of another class. Of those 36, 12 components were subclasses that populated insertion points defined by a base class. So approximately ⅓ of the components used subclasses, and ⅓ of those filled in base class insertion points. QuickUI’s base class library contained only general-purpose components, and it is typically proprietary specializations of general components that most need the ability to fill in base class insertion points. Applications building on top of general-purpose components will likely see a higher portion of their app-specific components use subclassing.
 
 It would be ideal if some of these issues could be addressed while preserving the core value of Shadow DOM.
