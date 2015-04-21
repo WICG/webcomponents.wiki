@@ -101,7 +101,7 @@ However, this feature was rolled back due to implementation challenges.
 
 To address the issues raised above, we propose two changes. First, deprecate the `<content>` element’s `select` attribute as the declarative syntax for designating which DOM nodes should be distributed to an insertion point. Instead, indicate distribution with a new attribute that names an insertion point.
 
-Disclaimer: In this proposal, the attribute for defining the name is called “slot”. The word “slot” is used both in the name of an attribute on the `<content>` element, and as an attribute (`content-slot`) for designating the insertion point to which an element should be distributed. The word “slot” should just be considered a placeholder. it could just as easily be called “name”, “parameter”, “insertion-point”, or something similar. We should focus first on the intent of the proposal and, if it seems interesting, only then tackle naming.
+_**Disclaimer:** In this proposal, the attribute for defining the name is called “slot”. The word “slot” is used both in the name of an attribute on the `<content>` element, and as an attribute (`content-slot`) for designating the insertion point to which an element should be distributed. The word “slot” should just be considered a placeholder. it could just as easily be called “name”, “parameter”, “insertion-point”, or something similar. We should focus first on the intent of the proposal and, if it seems interesting, only then tackle naming._
 
 Using the combo box example presented earlier, the three insertion points for a base `<combo-box>` component could be defined as follows:
 
@@ -214,3 +214,12 @@ For example, a new subclass of `<combo-box>` may wish to populate the dropdown s
 ```
 
 This ability to override a base class insertion point would permit web component classes that have the full range of expression possible in most object-oriented languages. This should facilitate a proper separation of user interface concerns.
+
+# Conclusion
+
+The changes proposed here will better align Shadow DOM with common, real-world scenarios encountered in the past three years of experience building production component libraries. It will remove support for some things that were possible, but which were not used in practice. These changes will also enable subclassing in web components as a fundamental means of achieving a good separation of user interface concerns.
+
+These changes can be accomplished without the need to support multiple shadow roots on a single element. Dropping that requirement would permit simplification of the Shadow DOM design, making it easier for browser vendors to support and maintain a Shadow DOM implementation.
+
+
+Contributors: Jan Miksovsky, Ryosuke Niwa, Edward O'Connor
