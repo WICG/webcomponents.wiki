@@ -141,5 +141,76 @@ A component instance can designate which light DOM children should be distribute
 This portion of the proposal improves upon the current convention of using a named CSS class in a `select` attribute:
 
 1. Explicitly naming insertion points better matches real-world use of `<content>` elements. That is, it replaces a loose convention (using a CSS class as a way to name an insertion point) with an explicit form. This should make component markup more consistent and predictable.
-2. Naming an insertion point is arguably easier to understand than using CSS selectors (or, more precisely, the subset of CSS selectors which are permissible in a “select” attribute) to designate content distribution.
+2. Naming an insertion point is arguably easier to understand than using CSS selectors (or, more precisely, the subset of CSS selectors which are permissible in a `select` attribute) to designate content distribution.
 3. This approach opens up the chance for a subclass to override an insertion point, as described below.
+
+# Proposal, part 2: Filling and re-exposing named insertion points
+
+The second proposed change is to allow subclasses to populate named insertion points defined by their base classes. This is analogous to the standard ability in object-oriented languages for a class to set or override a base class property.
+
+Continuing the combo box example, consider a subclass called `<date-combo-box>` that wants to extend the base `<combo-box>` component. It wants to fill in the base `<combo-box>` insertion points with some more specific content. It wants to use:
+
+* A date input element for the input portion.
+* A calendar icon for the button icon
+* A calendar for the dropdown set of choices.
+
+To support this common scenario, a subclass should be able to partially or completely fill in an insertion point defined by a base class. Several syntax approaches are possible. One declarative syntax would use the same proposed syntax for component instantiation shown earlier, in which elements are tagged with a `content-slot` attribute:
+
+```
+<!-- For date-combo-box, which inherits from combo-box -->
+<template>
+  <input type="date" content-slot="inputElement">
+  <img src="calendarIcon.png" content-slot="icon">
+  <month-calendar content-slot="dropdown"></month-calendar>
+</template>
+```
+Or, an imperative syntax:
+
+```
+/* date-combo-box.js */
+var dateTemplate = document.querySelector(“#dateTemplate”);
+var dateTree = dateTemplate.content.cloneNode(true);
+this.shadowRoot.addToPool(dateTree);
+```
+
+Here, `addToPool` (name TBD) is a way to populate the pool of children from the subclass.
+
+In this approach, the subclass’ template is cloned to create a tree that is not (necessarily) a separate shadow tree rendered in the document. Rather, it could simply be an internal tree used as a source for elements which are distributed to a single shadow tree created by the base class. Among other things, this internal subclass’ tree would not participate in matters such as event handling — only the single rendered tree would handle events.
+
+An alternative declarative syntax would require a subclass to define separate templates for each content slot they wish to fill:
+
+```
+<template content-slot="inputElement">
+  <input type="date">
+</template>
+<template content-slot="icon">
+  <img src="calendarIcon.png">
+</template>
+<template content-slot="dropdown">
+  <month-calendar></month-calendar>
+</template>
+```
+
+An alternative imperative syntax would permit a subclass to directly assign content (e.g., cloned from a template) to a named insertion point using an addToSlot() function:
+
+```
+var inputElementTemplate = document.querySelector('#dateComboBoxInput');
+this.shadowRoot.addToSlot(‘inputElement’,
+    inputElementTemplate.content.cloneNode(true));
+```
+
+For the time being, the main point here is not the precise syntax, but rather what it permits. The syntax should allow a subclass to fill in a base class insertion point and then re-expose an insertion point with the same name. Instances of this subclass would then distribute the content to that overridden insertion point.
+
+For example, a new subclass of `<combo-box>` may wish to populate the dropdown slot with some stock text, and then re-expose that same named insertion point:
+
+```
+<!-- For a combo-box subclass that adds stock text to the dropdown. -->
+<template>
+  <div content-slot="dropdown">
+    Here are your choices:
+    <content slot="dropdown"></content>
+  </div>
+</template>
+```
+
+This ability to override a base class insertion point would permit web component classes that have the full range of expression possible in most object-oriented languages. This should facilitate a proper separation of user interface concerns.
