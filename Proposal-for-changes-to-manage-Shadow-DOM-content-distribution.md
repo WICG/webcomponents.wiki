@@ -96,3 +96,50 @@ For a brief period of time, it was possible in Blink for a subclass to distribut
 ```
 
 However, this feature was rolled back due to implementation challenges.
+
+# Proposal, part 1: Syntax for named insertion points
+
+To address the issues raised above, we propose two changes. First, deprecate the `<content>` element’s `select` attribute as the declarative syntax for designating which DOM nodes should be distributed to an insertion point. Instead, indicate distribution with a new attribute that names an insertion point.
+
+Disclaimer: In this proposal, the attribute for defining the name is called “slot”. The word “slot” is used both in the name of an attribute on the `<content>` element, and as an attribute (`content-slot`) for designating the insertion point to which an element should be distributed. The word “slot” should just be considered a placeholder. it could just as easily be called “name”, “parameter”, “insertion-point”, or something similar. We should focus first on the intent of the proposal and, if it seems interesting, only then tackle naming.
+
+Using the combo box example presented earlier, the three insertion points for a base `<combo-box>` component could be defined as follows:
+
+```
+<!-- For base combo-box class -->
+<template>
+  <style>… styles go here …</style>
+  <div id="topPortion">
+    <content slot="inputElement">
+      <input type="text”>
+    </content>
+    <button id="dropdownButton">
+      <content slot="icon">
+        <img src="downArrow.png">
+      </content>
+    </button>
+  </div>
+  <div id="dropdownPortion">
+    <content slot="dropdown">
+      <!-- Base class doesn’t define choices that go in the dropdown. -->
+    </content>
+  </div>
+</template>
+```
+
+A component instance can designate which light DOM children should be distributed to those named insertion points by referencing the named slot. This is done with an attribute, here tentatively named “content-slot”:
+
+```
+<combo-box>
+  <img content-slot=”icon”>
+  <div content-slot="dropdown">
+    … Choices go here …
+  </div>
+</combo-box>
+```
+
+This portion of the proposal improves upon the current convention of using a named CSS class in a `select` attribute:
+
+1. Explicitly naming insertion points better matches real-world use of `<content>` elements. That is, it replaces a loose convention (using a CSS class as a way to name an insertion point) with an explicit form. This should make component markup more consistent and predictable.
+2. Naming an insertion point is arguably easier to understand than using CSS selectors (or, more precisely, the subset of CSS selectors which are permissible in a “select” attribute) to designate content distribution.
+3. This approach opens up the chance for a subclass to override an insertion point, as described below.
