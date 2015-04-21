@@ -62,7 +62,7 @@ The following comments are based on analysis of three public web component libra
 
   To provide some concrete data regarding this feature, an earlier general-purpose component library called [QuickUI](http://www.google.com/url?q=http%3A%2F%2Fquickui.org%2Fcatalog%2F&sa=D&sntz=1&usg=AFQjCNELVo-WYvHN0NWtatvYNtzry8ZGyg) was analyzed. This library, the predecessor to the Basic Web Components library, had ample support for subclassing. QuickUI’s class library contained 94 components, of which 36 are subclasses of another class. Of those 36, 12 components were subclasses that populated insertion points defined by a base class. So approximately ⅓ of the components used subclasses, and ⅓ of those filled in base class insertion points. QuickUI’s base class library contained only general-purpose components, and it is typically proprietary specializations of general components that most need the ability to fill in base class insertion points. Applications building on top of general-purpose components will likely see a higher portion of their app-specific components use subclassing.
 
-It would be ideal if some of these issues could be addressed while preserving the core value of Shadow DOM.
+It would be ideal if these issues could be addressed while preserving the core value of Shadow DOM.
 
 # Combo Box: an example where component subclassing is desired
 
