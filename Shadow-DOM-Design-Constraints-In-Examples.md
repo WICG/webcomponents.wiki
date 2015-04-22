@@ -100,7 +100,7 @@ One would like to be able to define a general purpose `<combo-box>` component th
 
 This has a top animation area (potentially with multiple states) and a main content area.
 
-### Page/item templates
+### Page templates
 
 These are usually proprietary layouts with more than one slot.
 
