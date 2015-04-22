@@ -86,9 +86,13 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ### Pull-to-refresh
 
+![Pull-to-refresh](../resources/Pull-to-Refresh.jpg)
+
+This has a top animation area (potentially with multiple states) and a main content area.
+
 ### Page/item templates
 
-These are typically proprietary layouts with more than one slot.
+These are usually proprietary layouts with more than one slot.
 
 ![Typical page template for a large site](../resources/Typical Page Template.png)
 
