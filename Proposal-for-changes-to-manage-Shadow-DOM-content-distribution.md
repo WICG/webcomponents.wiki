@@ -138,6 +138,8 @@ A component instance can designate which light DOM children should be distribute
 </combo-box>
 ```
 
+A component can provide a default `<content>` insertion point by omitting the `slot` attribute. (This is the same as omitting a `select` attribute in the current design.) Any light DOM children without an explicit `content-slot` attribute will be distributed to that default insertion point.
+
 This portion of the proposal improves upon the current convention of using a named CSS class in a `select` attribute:
 
 1. Explicitly naming insertion points better matches real-world use of `<content>` elements. That is, it replaces a loose convention (using a CSS class as a way to name an insertion point) with an explicit form. This should make component markup more consistent and predictable.
