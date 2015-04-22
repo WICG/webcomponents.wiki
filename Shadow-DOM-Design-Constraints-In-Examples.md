@@ -84,6 +84,16 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ### Combo box
 
+![date combo box](../resources/date-combo-box.png)
+
+This combo box example has multiple insertion points:
+
+* An icon or label that goes in the push button (here, an orange calendar icon)
+* The contents of the combo box’s dropdown (here, a calendar)
+* The input element used for the text input portion (here, a date picker).
+ 
+One would like to be able to define a general purpose `<combo-box>` component that handles the opening/closing and positioning of the dropdown. One would then like to be able to define subclasses that extend this to create specialized combo boxes like a `<date-combo-box>`, `<color-combo-box>`, and so on.
+
 ### Pull-to-refresh
 
 ![Pull-to-refresh](../resources/Pull-to-Refresh.jpg)
