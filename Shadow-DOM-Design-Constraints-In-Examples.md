@@ -108,6 +108,12 @@ These are usually proprietary layouts with more than one slot.
 
 Typical page template for a large site. The base template class defines slots for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
 
+### Modal dialog
+
+![Modal dialog](../resources/Modal Dialog.png)
+
+A simple modal dialog may have header, body, and footer (button) slots.
+
 ### Drawer Panel
 
 [// needs pic](https://www.polymer-project.org/0.5/docs/elements/core-drawer-panel.html)
@@ -142,6 +148,16 @@ Could be used directly, but is primarily designed as an abstract component. For 
 ### Constraints:
 * implementation details of the base class are hidden from the super class.
 * super class should have a choice to compose the rendering of the base class in one of its insertion points.
+
+### Icon button
+
+![Button with icon](../resources/Icon Button.png)
+
+A base `<plain-button>` class defines styling, interaction states, etc. A subclass called `<shield-button>` wants to subclass `<plain-button>`, add a stock icon, and then allow users to supply the remaining content (a text label).
+
+This has the constraint:
+
+* A subclass wants to partially fill in a slot defined by a base class.
 
 ## Component Use In Real World
 
