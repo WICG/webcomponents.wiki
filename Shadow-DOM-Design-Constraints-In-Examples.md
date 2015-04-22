@@ -84,7 +84,7 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ### Combo box
 
-![date combo box](../resources/date-combo-box.png)
+![date combo box](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/date-combo-box.png)
 
 This combo box example has multiple insertion points:
 
@@ -96,7 +96,7 @@ One would like to be able to define a general purpose `<combo-box>` component th
 
 ### Pull-to-refresh
 
-![Pull-to-refresh](../resources/Pull-to-Refresh.jpg)
+![Pull-to-refresh](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Pull-to-Refresh.jpg)
 
 This has a top animation area (potentially with multiple states) and a main content area.
 
@@ -104,13 +104,13 @@ This has a top animation area (potentially with multiple states) and a main cont
 
 These are usually proprietary layouts with more than one slot.
 
-![Typical page template for a large site](../resources/Typical Page Template.png)
+![Typical page template for a large site](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Typical Page Template.png)
 
 Typical page template for a large site. The base template class defines slots for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
 
 ### Modal dialog
 
-![Modal dialog](../resources/Modal Dialog.png)
+![Modal dialog](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Modal Dialog.png)
 
 A simple modal dialog may have header, body, and footer (button) slots.
 
@@ -151,7 +151,7 @@ Could be used directly, but is primarily designed as an abstract component. For 
 
 ### Icon button
 
-![Button with icon](../resources/Icon Button.png)
+![Button with icon](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Icon Button.png)
 
 A base `<plain-button>` class defines styling, interaction states, etc. A subclass called `<shield-button>` wants to subclass `<plain-button>`, add a stock icon, and then allow users to supply the remaining content (a text label).
 
