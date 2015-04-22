@@ -82,6 +82,18 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ## Component With Several Insertion Points
 
+### Combo box
+
+### Pull-to-refresh
+
+### Page/item templates
+
+These are typically proprietary layouts with more than one slot.
+
+![Typical page template for a large site](../resources/Typical Page Template.png)
+
+Typical page template for a large site. The base template class defines slots for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
+
 ### Drawer Panel
 
 [// needs pic](https://www.polymer-project.org/0.5/docs/elements/core-drawer-panel.html)
