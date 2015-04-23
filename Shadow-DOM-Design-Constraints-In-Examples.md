@@ -94,7 +94,7 @@ This has a top animation area (potentially with multiple states) and a main cont
 
 ![Modal dialog](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Modal Dialog.png)
 
-A simple modal dialog may have header, body, and footer (button) slots.
+A simple modal dialog may have header, body, and footer (button) insertion points.
 
 ### Drawer Panel
 
@@ -133,7 +133,7 @@ These are usually proprietary layouts with more than one insertion points.
 
 ![Typical page template for a large site](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Typical Page Template.png)
 
-Typical page template for a large site. The base template class defines insertion points for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
+Typical page template for a large site. The base template class defines insertion points for a number of regions. Subclassing may partially fill in these insertion points. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” insertion points has been pre-filled with the department name.
 
 ### Combo box
 
@@ -147,19 +147,16 @@ This combo box example has multiple insertion points:
  
 One would like to be able to define a general purpose `<combo-box>` component that handles the opening/closing and positioning of the dropdown. One would then like to be able to define subclasses that extend this to create specialized combo boxes like a `<date-combo-box>`, `<color-combo-box>`, and so on.
 
-### Constraints:
-* implementation details of the base class are hidden from the super class.
-* super class should have a choice to compose the rendering of the base class in one of its insertion points.
-
 ### Icon button
 
 ![Button with icon](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Icon Button.png)
 
 A base `<plain-button>` class defines styling, interaction states, etc. A subclass called `<shield-button>` wants to subclass `<plain-button>`, add a stock icon, and then allow users to supply the remaining content (a text label).
 
-This has the constraint:
-
-* A subclass wants to partially fill in a slot defined by a base class.
+### Constraints:
+* implementation details of the base class are hidden from the super class.
+* super class should have a choice to compose the rendering of the base class in one of its insertion points.
+* a base class may want to partially fill in an insertion point defined by a base class.
 
 ## Component Use In Real World
 
