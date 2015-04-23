@@ -17,7 +17,7 @@ Cons:
 * performance: may result in "submerged" trees that aren't rendered but still participate in style/layout
 
 Cost/benefit of change:
-* Disables the use case for general inheritance-based component composition (examples: http://blog.quickui.org/2013/11/08/filling-slots-in-shadow/ and Firefox UI in XBL)
+* Disables the use case for general [inheritance-based component composition](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#inherited-components)  and Firefox UI in XBL)
 * Makes implementing Shadow DOM easier
 
 Alternative ideas:
