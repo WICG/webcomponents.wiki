@@ -22,6 +22,7 @@ Cost/benefit of change:
 
 Alternative ideas:
 * add imperative equivalent, the ability to transfer a shadow tree from one host to another.
+* [Ryosuke/Ted/Jan Proposal](https://github.com/w3c/webcomponents/wiki/Proposal-for-changes-to-manage-Shadow-DOM-content-distribution)
 
 ## B. The default value of "closed shadow tree" flag
 
