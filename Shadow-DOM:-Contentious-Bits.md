@@ -58,6 +58,9 @@ Closed-by-default Cons:
 Alternative Ideas:
 * Don't have the default value. Make developer choose their mode when creating a shadow root.
 
+Feedback from Web Developers:
+* [1](https://www.w3.org/Bugs/Public/show_bug.cgi?id=27775#c11)
+
 ## C. The imperative distribution API
 
 Current state: **needs working proposal**
