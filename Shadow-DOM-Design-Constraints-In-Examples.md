@@ -82,17 +82,6 @@ console.log(document.activeElement); // never returns the elements, representing
 
 ## Component With Several Insertion Points
 
-### Combo box
-
-![date combo box](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/date-combo-box.png)
-
-This combo box example has multiple insertion points:
-
-* An icon or label that goes in the push button (here, an orange calendar icon)
-* The contents of the combo box’s dropdown (here, a calendar)
-* The input element used for the text input portion (here, a date picker).
- 
-One would like to be able to define a general purpose `<combo-box>` component that handles the opening/closing and positioning of the dropdown. One would then like to be able to define subclasses that extend this to create specialized combo boxes like a `<date-combo-box>`, `<color-combo-box>`, and so on.
 
 ### Pull-to-refresh
 
@@ -100,13 +89,6 @@ One would like to be able to define a general purpose `<combo-box>` component th
 
 This has a top animation area (potentially with multiple states) and a main content area.
 
-### Page templates
-
-These are usually proprietary layouts with more than one slot.
-
-![Typical page template for a large site](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Typical Page Template.png)
-
-Typical page template for a large site. The base template class defines slots for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
 
 ### Modal dialog
 
@@ -144,6 +126,26 @@ A simple modal dialog may have header, body, and footer (button) slots.
 
 A base class for slideshows, image carousels, and other cases where a sequence of items are shown.
 Could be used directly, but is primarily designed as an abstract component. For example, `basic-sequence` could be a base class of [`basic-carousel`](https://github.com/w3c/webcomponents/wiki/Shadow-DOM-Design-Constraints-In-Examples#basic-carousel).
+
+### Page templates
+
+These are usually proprietary layouts with more than one insertion points.
+
+![Typical page template for a large site](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/Typical Page Template.png)
+
+Typical page template for a large site. The base template class defines insertion points for a number of regions. Subclassing may partially fill in these slots. E.g., in this example from a university web site, a particular department may want to create a subclass where the “Department/Faculty Name” slot has been pre-filled with the department name.
+
+### Combo box
+
+![date combo box](https://raw.githubusercontent.com/wiki/w3c/webcomponents/resources/date-combo-box.png)
+
+This combo box example has multiple insertion points:
+
+* An icon or label that goes in the push button (here, an orange calendar icon)
+* The contents of the combo box’s dropdown (here, a calendar)
+* The input element used for the text input portion (here, a date picker).
+ 
+One would like to be able to define a general purpose `<combo-box>` component that handles the opening/closing and positioning of the dropdown. One would then like to be able to define subclasses that extend this to create specialized combo boxes like a `<date-combo-box>`, `<color-combo-box>`, and so on.
 
 ### Constraints:
 * implementation details of the base class are hidden from the super class.
