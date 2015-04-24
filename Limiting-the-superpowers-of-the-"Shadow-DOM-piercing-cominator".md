@@ -1,4 +1,4 @@
-###### Prepared by Travis Leithead and Arron Eichols
+###### Prepared by Travis Leithead and Arron Eicholz
 
 *Note, this approach may be obsoleted by the removal of the `>>>` mega-weapon for selecting through Shadow DOM boundaries. Otherwise, we think the following concept is very important to a complete web components ecosystem.*
 
