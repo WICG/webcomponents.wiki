@@ -1,4 +1,4 @@
-###### Prepared by Travis Leithead and Arron Eichols
+###### Prepared by Travis Leithead and Arron Eicholz
 
 *Note: Parts of the below proposal (specifically the Worker-like JS global singleton) are based on a previous proposal by Elliott Sprehn: [DOMWorker](https://docs.google.com/document/d/1V7ci1-lBTY6AJxgN99aCMwjZKCjKv1v3y_7WLtcgM00/edit?pli=1)*
 
