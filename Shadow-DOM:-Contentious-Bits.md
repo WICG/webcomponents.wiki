@@ -82,7 +82,7 @@ Cons:
 Alternative Ideas:
 * There are several possible [workarounds](http://jsbin.com/baholi/3/edit?html,js,output), but they do not satisfy the [web components gold standard](https://github.com/webcomponents/gold-standard/wiki#content)'s [content reprojection](https://github.com/webcomponents/gold-standard/wiki/Content-Reprojection) criteria.
 
-## D. Separate Event Retargeting from of Style Composition
+## D. Separate Event Retargeting from Style Composition
 
 Current state: **being considered**
 
