@@ -34,7 +34,7 @@ Cons:
 
 # Other significant issues
 
-These haven't yet been analyzed enough to develop clear positions on them.
+These haven't yet been analyzed enough to develop clear positions on them. If you've thought about these and/or have a proposal to offer, please add detail!
 
 * It's unclear what's the earliest point at which a component can expect all of its children to be present. The `createdCallback` can hypothetically fire before all children are present. This means the component may prematurely perform work on a subset of the final children, or may need to redo work later when all children are finally present.
 
