@@ -9,6 +9,7 @@ This is the current behavior in the spec. Components are expected to perform ini
 
 Pros:
 * (pros go here)
+
 Cons:
 * (cons go here)
 
@@ -18,12 +19,17 @@ and require that it (somehow) invoke the base HTMLElement constructor
 
 Pros:
 * (pros go here)
+
 Cons:
 * (cons go here)
 
-Alternative is createdCallback
-return result from registerElement -- should be same class passed in, or else nothing
-finishedParsing callback -- missing
+
+# Other significant issues
+
+* It's unclear what's the earliest point at which a component can expect all of its children to be present. The `createdCallback` can hypothetically fire before all children are present. This means the component may prematurely perform work on a subset of the final children, or may need to redo work later when all children are finally present.
+
+* A call to `registerElement()` currently returned a generated constructor. This is surprising behavior, especially when a class has been supplied as an argument.
+
 only run createdCallback when finished parsing?
 what about upgrades of children -- auto vs manual, tree order vs bottom-up
 attributeChangedCallback -- to avoid invoking every time a style property is changed
