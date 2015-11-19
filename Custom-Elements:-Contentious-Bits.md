@@ -40,7 +40,7 @@ These haven't yet been analyzed enough to develop clear positions on them.
 
 * Related to the above point, if a component contains children which are also components, when can the containing component expect to know those children have been upgraded? Is upgrade done in tree-order or bottom-up?
 
-* A call to `registerElement()` currently returned a generated constructor. This is surprising behavior, especially when a class has been supplied as an argument.
+* A call to `registerElement()` currently returned a generated constructor that will differ from the class which was passed in. This is surprising behavior.
 
 * Should attributeChangedCallback be invoked every time a style property is changed? Should this callback be dropped, and the component rely on observing mutations on itself to become aware of attribute changes? Should attributeChangedCallback take a filter of attributes the component is interested in tracking?
 
