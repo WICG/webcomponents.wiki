@@ -42,6 +42,8 @@ The Constructor-Dmitry proposal removes this nondeterminism, leaving the only wo
 - Elements which are created via the parser will necessarily always have no children or attributes.
     - This can be specced either direction, but Maciej requested the no children/attributes alternative, so that is what the Constructor-Dmitry proposal currently outlines. Elliott is not terribly comfortable with this.
 
+Constructor-Dmitry still proposes using nanotask timing for the constructor, i.e. never calling it synchronously from inside algorithms like cloneNode or innerHTML DocumentFragment construction.
+
 At the last F2F, there was talk of tricks that would allow the world view to consistently be that of no children/no attributes, even for upgrades; the thinking is that then authors would be more careful, and not write code that breaks `document.createElement("x-custom-element")`-style usage. Elliott has proposed one potential solution along these lines with his [backing swap proposal](https://lists.w3.org/Archives/Public/public-webapps/2015OctDec/0118.html), and Maciej was given an action item to figure out similar tricks.
 
 ## Attached/detached vs. inserted/removed hooks
