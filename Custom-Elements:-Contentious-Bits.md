@@ -69,6 +69,7 @@ As raised in [#350](https://github.com/w3c/webcomponents/issues/350), attributes
 - Remove `attributeChanged` (for now?); judicious use of `MutationObserver`s, and especially their `takeRecord()`s method, can provide almost the same functionality, including synchronous property/attribute reflection.
 - Provide an `attributeFilter` option (probably spelled `[Element.attributeFilter]`) to allow custom element classes to choose which attributes they receive notifications for.
 - Pare down `attributeChanged` to only contain the attribute name, and not contain a serialization of the attribute. This means that the `attributeChanged` "spam" will still occur, but it allows implementations to continue lazily serializing attributes like `style=""`.
+- Just don't call `attributeChanged` for style at all. Optionally provide a different hook for that, perhaps with batched timing like `MutationObserver`, or perhaps some more general "style change observer" that works for more than just inline `style=""`.
 
 # Other issues worth mentioning
 
