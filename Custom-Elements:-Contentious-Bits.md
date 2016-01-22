@@ -82,3 +82,5 @@ These haven't yet been analyzed enough to develop clear positions on them. If yo
 * If a component contains children which are also components, when can the containing component expect to know those children have been upgraded? Is upgrade done in tree-order or bottom-up?
 
 * How can we resolve name conflicts in element tags? Should we support multiple registries? In designing for ES6, is the expected pattern for a component module to just export a class that can registered by the importer, or is the module expected to register the component itself (that is, as a side effect)?
+
+* What is the fate of `is=""`?
