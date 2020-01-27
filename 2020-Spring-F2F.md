@@ -1,0 +1,17 @@
+## Logistics
+
+* When: 23–24 March, 2020
+* Where: [Sofitel Baltimore](https://g.page/SofitelParisBaltimore?share) in Paris, France
+* Host: Salesforce
+
+The room we have booked is for 25 people.
+
+## Atendees
+
+| Name | Arrival | Departure | Hotel | Dietary restrictions | Notes |
+| ---- | ------- | --------- | ----- | -------------------- | ----- |
+| Theresa O'Connor ||||||
+
+Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
+
+## Agenda
