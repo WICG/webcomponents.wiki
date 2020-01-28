@@ -11,6 +11,7 @@ The room we have booked is for 25 people.
 | Name | Arrival | Departure | Hotel | Dietary restrictions | Notes |
 | ---- | ------- | --------- | ----- | -------------------- | ----- |
 | Theresa O'Connor ||||||
+| Anne van Kesteren ||||||
 
 Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
 
