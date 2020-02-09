@@ -16,7 +16,8 @@ The room we have booked is for 25 people.
 | Mason Freed | March 23 at noon | March 25 morning | Sofitel |||
 | Jan Miksovsky | March 21 | March 25 | Sofitel | None | |
 | Diego Ferreiro Val | March 21 | March 25 | Sofitel | None | |
-| Eugene Kashida |||| None ||
+| Eugene Kashida |||| None || 
+| Lars den Bakker | March 22 | March 25 | To be determined | None || 
 
 
 Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
