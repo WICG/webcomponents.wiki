@@ -11,6 +11,7 @@ The room we have booked is for 25 people.
 | Name | Arrival | Departure | Hotel | Dietary restrictions | Notes |
 | ---- | ------- | --------- | ----- | -------------------- | ----- |
 | Theresa O'Connor ||||||
+| Ryosuke Niwa | March 21 | March 25 | Sofitel | None ||
 | Anne van Kesteren ||||||
 | Pierre-Marie Dartus |||| None | Already on site |
 | Mason Freed | March 23 at noon | March 25 morning | Sofitel |||
