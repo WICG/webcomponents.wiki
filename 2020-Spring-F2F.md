@@ -21,6 +21,7 @@ The room we have booked is for 25 people.
 | Eugene Kashida |||| None || 
 | Lars den Bakker | March 22 | March 25 | To be determined | None || 
 | Tomek Wytrębowicz | March 21 | March 25 | Floride-Etoile  | None || 
+| Tomek Wytrębowicz | March 22? | March 25? | TBD  | None || 
 
 
 Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
