@@ -6,7 +6,7 @@
 
 The room we have booked is for 25 people.
 
-## Atendees
+## Attendees
 
 | Name | Arrival | Departure | Hotel | Dietary restrictions | Notes |
 | ---- | ------- | --------- | ----- | -------------------- | ----- |
@@ -28,3 +28,4 @@ The room we have booked is for 25 people.
 Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
 
 ## Agenda
+- Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
