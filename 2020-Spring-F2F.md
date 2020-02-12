@@ -13,6 +13,7 @@ The room we have booked is for 25 people.
 | Theresa O'Connor | March 22 | March 25 | Sofitel| None |UA 990 / UA 984 |
 | Ryosuke Niwa | March 21 | March 25 | Sofitel | None ||
 | Anne van Kesteren ||||||
+| Emilio Cobos Álvarez ||||||
 | Pierre-Marie Dartus |||| None | Already on site |
 | Mason Freed | March 23 at noon | March 25 morning | Sofitel |||
 | Jan Miksovsky | March 21 | March 25 | Sofitel | None | |
