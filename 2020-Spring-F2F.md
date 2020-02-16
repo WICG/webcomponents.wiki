@@ -21,6 +21,7 @@ The room we have booked is for 25 people.
 | Caridy Patiño | March 21 | March 25 | | None | |
 | Eugene Kashida |||| None || 
 | Lars den Bakker | March 22 | March 25 | To be determined | None || 
+| Goffert van Gool | March 22 | March 25 | Floride-Etoile | None ||
 | Tomek Wytrębowicz | March 21 | March 25 | Floride-Etoile  | None || 
 | Brian Kardell | March 22? | March 25? | TBD  | None || 
 
