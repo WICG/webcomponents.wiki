@@ -15,7 +15,7 @@ The room we have booked is for 25 people.
 | Anne van Kesteren ||||||
 | Emilio Cobos Álvarez ||||||
 | Pierre-Marie Dartus |||| None | Already on site |
-| Mason Freed | March 23 at noon | March 25 morning | Sofitel |||
+| Mason Freed | March 23 at noon | March 25 morning | Sofitel ||Likely canceling flights, would still like to dial in|
 | Jan Miksovsky | March 21 | March 25 | Sofitel | None | |
 | Diego Ferreiro Val | March 21 | March 25 | Sofitel | None | |
 | Caridy Patiño | March 21 | March 25 | | None | |
