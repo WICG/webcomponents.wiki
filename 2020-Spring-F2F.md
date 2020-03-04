@@ -1,10 +1,13 @@
 ## Logistics
 
-* When: 23–24 March, 2020
-* Where: [Sofitel Baltimore](https://g.page/SofitelParisBaltimore?share) in Paris, France
-* Host: Salesforce
+> The in-person F2F meeting has been [canceled](https://github.com/w3c/webcomponents/issues/855#issuecomment-594548303) coronavirus prevention. The meeting will be held via video conference.
 
-The room we have booked is for 25 people.
+* When: TBD
+* Where: TBD
+
+## Agenda
+
+- Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
 
 ## Attendees
 
@@ -23,9 +26,3 @@ The room we have booked is for 25 people.
 | Goffert van Gool | March 22 | March 25 | Floride-Etoile | None ||
 | Tomek Wytrębowicz | March 21 | March 25 | Floride-Etoile  | None || 
 | Brian Kardell | March 22? | March 25? | TBD  | None || 
-
-
-Salesforce has generously arranged for a [negotiated rate](https://github.com/w3c/webcomponents/files/4104803/Reservation.Form.SALESFORCE.PDF) at the Sofitel; if you need a place to stay for the meeting, please consider taking them up on this.
-
-## Agenda
-- Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
