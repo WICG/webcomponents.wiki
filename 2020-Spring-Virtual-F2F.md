@@ -11,10 +11,10 @@
 
 ## Attendees
 
-| Name | Notes |
+| Name | Time Zone |
 | ---- | ----- |
-| Theresa O'Connor ||
-| Ryosuke Niwa ||
+| Theresa O'Connor | PDT (UTC -7) |
+| Ryosuke Niwa | PDT (UTC -7) |
 | Anne van Kesteren ||
 | Emilio Cobos Álvarez ||
 | Pierre-Marie Dartus ||
