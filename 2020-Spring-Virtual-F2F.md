@@ -17,7 +17,7 @@
 | Ryosuke Niwa | PDT (UTC -7) |
 | Anne van Kesteren ||
 | Emilio Cobos Álvarez ||
-| Pierre-Marie Dartus ||
+| Pierre-Marie Dartus | CET (UTC +1) |
 | Mason Freed ||
 | Jan Miksovsky ||
 | Diego Ferreiro Val ||
