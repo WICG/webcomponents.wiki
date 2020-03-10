@@ -25,4 +25,4 @@
 | Lars den Bakker | CET (UTC +1) |
 | Goffert van Gool | CET (UTC +1) |
 | Tomek Wytrębowicz ||
-| Brian Kardell ||
+| Brian Kardell | EST |
