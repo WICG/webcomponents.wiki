@@ -28,3 +28,4 @@
 | Goffert van Gool | CET (UTC +1) |
 | Tomek Wytrębowicz ||
 | Brian Kardell | EST |
+| Justin Fagnani | PDT (UTC -7) |
