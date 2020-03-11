@@ -8,6 +8,8 @@
 ## Agenda
 
 - Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
+- Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
+- Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
 
 ## Attendees
 
