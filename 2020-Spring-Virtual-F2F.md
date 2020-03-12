@@ -21,7 +21,7 @@
 | Emilio Cobos Álvarez ||
 | Pierre-Marie Dartus | CET (UTC +1) |
 | Mason Freed ||
-| Jan Miksovsky ||
+| Jan Miksovsky | PDT (UTC -7) |
 | Diego Ferreiro Val ||
 | Caridy Patiño ||
 | Lars den Bakker | CET (UTC +1) |
