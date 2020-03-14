@@ -26,6 +26,6 @@
 | Caridy Patiño ||
 | Lars den Bakker | CET (UTC +1) |
 | Goffert van Gool | CET (UTC +1) |
-| Tomek Wytrębowicz ||
+| Tomek Wytrębowicz | CET (UTC +1) |
 | Brian Kardell | EST |
 | Justin Fagnani | PDT (UTC -7) |
