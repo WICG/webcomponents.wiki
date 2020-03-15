@@ -10,6 +10,7 @@
 - Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
 - Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
 - Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
+- State propagation of [lang](https://github.com/whatwg/html/issues/4906), [title](https://github.com/whatwg/html/issues/3821) and [dir](https://github.com/whatwg/html/issues/3699)
 
 ## Attendees
 
@@ -29,3 +30,4 @@
 | Tomek Wytrębowicz | CET (UTC +1) |
 | Brian Kardell | EST |
 | Justin Fagnani | PDT (UTC -7) |
+| Westbrook Johnssono | EDT (UTC -4) |
