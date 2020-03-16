@@ -23,7 +23,7 @@
 | Pierre-Marie Dartus | CET (UTC +1) |
 | Mason Freed ||
 | Jan Miksovsky | PDT (UTC -7) |
-| Diego Ferreiro Val ||
+| Diego Ferreiro Val | PDT (UTC - 7)|
 | Caridy Patiño ||
 | Lars den Bakker | CET (UTC +1) |
 | Goffert van Gool | CET (UTC +1) |
