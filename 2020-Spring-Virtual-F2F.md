@@ -21,7 +21,7 @@
 | Anne van Kesteren ||
 | Emilio Cobos Álvarez ||
 | Pierre-Marie Dartus | CET (UTC +1) |
-| Mason Freed ||
+| Mason Freed | PDT (UTC -7) |
 | Jan Miksovsky | PDT (UTC -7) |
 | Diego Ferreiro Val | PDT (UTC - 7)|
 | Caridy Patiño ||
