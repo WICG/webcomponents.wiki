@@ -7,6 +7,12 @@
 
 ## Agenda
 
+We're tracking the complete set of topics in a [live agenda document](https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit) that we'll use in the meeting.
+
+If anyone has problems editing that document, please update the list below. @janmiksovsky is monitoring this page for changes and will copy new content over.
+
+Previous agenda contributions:
+
 - Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
 - Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
 - Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
