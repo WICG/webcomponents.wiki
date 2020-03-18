@@ -2,8 +2,8 @@
 
 > The meeting will be held via video conference.
 
-* When: TBD
-* Where: TBD
+* When: Monday 23 & Tuesday 24, 3 PM - 7 PM UTC
+* Where: [Online](#conference-call-information)
 
 ## Agenda
 
@@ -11,6 +11,17 @@
 - Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
 - Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
 - State propagation of [lang](https://github.com/whatwg/html/issues/4906), [title](https://github.com/whatwg/html/issues/3821) and [dir](https://github.com/whatwg/html/issues/3699)
+
+## Meeting invites
+
+- [Web Component F2F - Day 1](https://calendar.google.com/event?action=TEMPLATE&tmeid=NGVycmtjNGI5OGZnOWIyYTM3cmdpNzg1ajMgZGFydHVzLnBpZXJyZW1hcmllQG0&tmsrc=dartus.pierremarie%40gmail.com)
+- [Web Component F2F - Day 2](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjRxNjcycWMwOXQxcDYzaDEwZHBjdGJqajMgZGFydHVzLnBpZXJyZW1hcmllQG0&tmsrc=dartus.pierremarie%40gmail.com)
+
+## Conference call information
+
+To join the video meeting, click this link: https://meet.google.com/bbj-kxox-cra
+
+Otherwise, to join by phone, dial +33 1 87 40 27 03 and enter this PIN: 969 359#. To view more phone numbers, click this link: https://tel.meet/bbj-kxox-cra?hs=5
 
 ## Attendees
 
