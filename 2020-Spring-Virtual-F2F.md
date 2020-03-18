@@ -11,7 +11,6 @@
 - Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
 - Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
 - State propagation of [lang](https://github.com/whatwg/html/issues/4906), [title](https://github.com/whatwg/html/issues/3821) and [dir](https://github.com/whatwg/html/issues/3699)
-- Quick Modules Update (10 min)
 
 ## Meeting invites
 
