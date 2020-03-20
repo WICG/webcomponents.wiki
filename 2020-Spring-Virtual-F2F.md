@@ -49,3 +49,4 @@ Otherwise, to join by phone, dial +33 1 87 40 27 03 and enter this PIN: 969 359#
 | Justin Fagnani | PDT (UTC -7) |
 | Westbrook Johnssono | EDT (UTC -4) |
 | Mu-An Chiou | EDT (UTC -4) |
+| Dan Clark | PDT (UTC -7) |
