@@ -19,10 +19,9 @@ Previous agenda contributions:
 - State propagation of [lang](https://github.com/whatwg/html/issues/4906), [title](https://github.com/whatwg/html/issues/3821) and [dir](https://github.com/whatwg/html/issues/3699)
 - `adoptedStyleSheets` changes or alternative ([issue](https://github.com/WICG/construct-stylesheets/issues/45))
 
-## Meeting invites
+## Calendar
 
-- [Web Component F2F - Day 1](https://calendar.google.com/event?action=TEMPLATE&tmeid=NGVycmtjNGI5OGZnOWIyYTM3cmdpNzg1ajMgZGFydHVzLnBpZXJyZW1hcmllQG0&tmsrc=dartus.pierremarie%40gmail.com)
-- [Web Component F2F - Day 2](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjRxNjcycWMwOXQxcDYzaDEwZHBjdGJqajMgZGFydHVzLnBpZXJyZW1hcmllQG0&tmsrc=dartus.pierremarie%40gmail.com)
+[Link](https://calendar.google.com/calendar?cid=OHIxbzFhcGptZ284cGcxZ2EzbXZ2c212bjRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Conference call information
 
