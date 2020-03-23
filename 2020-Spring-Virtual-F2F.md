@@ -9,15 +9,7 @@
 
 We're tracking the complete set of topics in a [live agenda document](https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit) that we'll use in the meeting.
 
-If anyone has problems editing that document, please update the list below. @janmiksovsky is monitoring this page for changes and will copy new content over.
-
-Previous agenda contributions:
-
-- Declarative Shadow DOM ([explainer](https://github.com/mfreed7/declarative-shadow-dom/blob/master/README.md), [spec issue](https://github.com/whatwg/dom/issues/831))
-- Scoped Custom Element Registries ([explainer PR](https://github.com/w3c/webcomponents/pull/865), [issue](https://github.com/w3c/webcomponents/issues/716))
-- Theming options for shadow roots ([issue](https://github.com/w3c/webcomponents/issues/864))
-- State propagation of [lang](https://github.com/whatwg/html/issues/4906), [title](https://github.com/whatwg/html/issues/3821) and [dir](https://github.com/whatwg/html/issues/3699)
-- `adoptedStyleSheets` changes or alternative ([issue](https://github.com/WICG/construct-stylesheets/issues/45))
+If anyone has problems editing that document, please let us know.
 
 ## Calendar
 
@@ -27,7 +19,7 @@ Previous agenda contributions:
 
 To join the video meeting, click this link: https://meet.google.com/bbj-kxox-cra
 
-Otherwise, to join by phone, dial +33 1 87 40 27 03 and enter this PIN: 969 359#. To view more phone numbers, click this link: https://tel.meet/bbj-kxox-cra?hs=5
+To join by phone, look up the best number to use and the PIN on this page: https://meet.google.com/tel/bbj-kxox-cra?hs=5
 
 ## Attendees
 
