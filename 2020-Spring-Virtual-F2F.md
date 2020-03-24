@@ -1,25 +1,17 @@
 ## Logistics
 
-> The meeting will be held via video conference.
-
 * When: Monday 23 & Tuesday 24, 3 PM - 7 PM UTC
-* Where: [Online](#conference-call-information)
-
-## Agenda
-
-We're tracking the complete set of topics in a [live agenda document](https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit) that we'll use in the meeting.
-
-If anyone has problems editing that document, please let us know.
-
-## Calendar
-
-[Link](https://calendar.google.com/calendar?cid=OHIxbzFhcGptZ284cGcxZ2EzbXZ2c212bjRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-
-## Conference call information
+* Where: VC (see below)
+Agenda and summary of conclusions: https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit#heading=h.9ut5sja3keva
+Minutes: [Day 1](https://www.w3.org/2020/03/23-components-minutes.html), [Day 2](https://www.w3.org/2020/03/24-components-minutes.html)
 
 To join the video meeting, click this link: https://meet.google.com/bbj-kxox-cra
 
 To join by phone, look up the best number to use and the PIN on this page: https://meet.google.com/tel/bbj-kxox-cra?hs=5
+
+## Calendar
+
+[Link](https://calendar.google.com/calendar?cid=OHIxbzFhcGptZ284cGcxZ2EzbXZ2c212bjRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Attendees
 
