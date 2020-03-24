@@ -5,7 +5,7 @@
 * Agenda: https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit#heading=h.9ut5sja3keva
 * Minutes: [Day 1](https://www.w3.org/2020/03/23-components-minutes.html), [Day 2](https://www.w3.org/2020/03/24-components-minutes.html)
 
-The agenda contains a summary of the conclusions reached during the meeting.
+While the agenda contains a summary of the conclusions reached during the meeting, participants should ensure that the progress made during the meeting is reflected on each existing issue (or new issues) on the relevant specs.
 
 ## Calendar
 
