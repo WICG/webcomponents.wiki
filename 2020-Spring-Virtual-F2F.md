@@ -3,7 +3,7 @@
 * When: Monday 23 & Tuesday 24, 3 PM - 7 PM UTC
 * Where: VC (see below)
 Agenda and summary of conclusions: https://docs.google.com/document/d/1lpy6k_ZlI5iVo-Y0vJaDfFAQvYRjpZqUcSlnOex2A0Q/edit#heading=h.9ut5sja3keva
-Minutes: [Day 1](https://www.w3.org/2020/03/23-components-minutes.html), [Day 2](https://www.w3.org/2020/03/24-components-minutes.html)
+* Minutes: [Day 1](https://www.w3.org/2020/03/23-components-minutes.html), [Day 2](https://www.w3.org/2020/03/24-components-minutes.html)
 
 To join the video meeting, click this link: https://meet.google.com/bbj-kxox-cra
 
